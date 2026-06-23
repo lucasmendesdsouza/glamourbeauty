@@ -1,0 +1,242 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.footer {
+  background: rgb(251, 237, 202);
+  color: rgb(255, 255, 255);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-col {
+  flex: 1 1 250px;
+  margin: 15px;
+  color: #000;
+}
+
+.footer-col h3 {
+  margin-bottom: 20px;
+  color: #ceb669; 
+ font-size: 24px;
+  font-weight: 300;
+}
+
+.footer-col p {
+  font-size: 17px;
+  color: #333333;
+  margin-bottom: 10px; 
+  line-height: 1.6;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color: #000000;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #000000;
+  padding-left: 5px;
+}
+
+/* Ícones sociais */
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #fff;
+  background: #222;
+  padding: 14px; 
+  font-size: 18px;
+  border-radius: 50%;
+  transition: 0.3s; 
+  position: relative; 
+  top: 10px;
+  
+}
+
+.social-icons a:hover {
+  background: #e3d379;
+  transform: scale(1.1);
+}
+
+/* Formulário */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+}
+
+.contact-form textarea {
+  height: 80px;
+  resize: none;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 10px;
+  background: #d2bd7e;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: rgb(251, 213, 141);
+}
+
+/* Mapa */
+.footer-map iframe {
+  width: 120%;
+  height: 120px;
+  border: 0;
+  filter: grayscale(100%) invert(90%);
+}
+
+.localização{
+  color: black;
+}
+
+.copy{
+  color: #000;
+}
+
+/* Bottom */
+.footer-bottom {
+  text-align: center;
+  padding: 15px;
+  background: rgb(255, 255, 255);
+  font-size: 14px;
+  color: #aaa;
+}
+
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .social-icons {
+    margin-top: 10px;
+  }
+} 
+
+/* =======================================================
+   CÓDIGO UNIFICADO: INÍCIO, TÍTULOS E ÍCONES DAS REDES
+======================================================= */
+
+/* 1. SOME COM A BOLINHA PRETA DO LADO DO INÍCIO DE QUALQUER JEITO */
+li, ul, .footer-col ul li, .footer-container ul li, footer ul li {
+    list-style: none !important;
+    list-style-type: none !important;
+}
+
+/* 2. COR MARROM DOURADO ELEGANTE PARA OS TÍTULOS E LETRAS */
+.footer-col h3, 
+.localizacao, 
+.com {
+    color: #5c4d37 !important; 
+}
+
+/* 3. BOTÃO INÍCIO COM A MOLDURA ARREDONDADA E COR MARROM DOURADA */
+footer a, 
+.footer a,
+.footer-container a,
+.footer-col a,
+a[href="Principal.html"] {
+    color: #5c4d37 !important;          
+    text-decoration: none !important;    
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    display: inline-block !important;
+    border: 1.5px solid #5c4d37 !important; 
+    padding: 8px 20px !important;           
+    border-radius: 30px !important;         
+    transition: all 0.3s ease !important;
+}
+
+/* Efeito ao passar o mouse no botão Início */
+footer a:hover,
+.footer a:hover,
+.footer-container a:hover,
+.footer-col a:hover,
+a[href="Principal.html"]:hover {
+    background-color: #5c4d37 !important; 
+    color: #ffffff !important;            
+}
+
+/* 4. ÍCONES DO INSTAGRAM E WHATSAPP NA MESMA COR E SEM FUNDO PRETO */
+.social-icons a {
+    background: none !important;           /* Tira o fundo preto antigo */
+    color: #5c4d37 !important;             /* Coloca o marrom dourado no ícone */
+    border: 1.5px solid #5c4d37 !important; /* Moldura fina igual a do Início */
+    border-radius: 50% !important;          /* Deixa os ícones redondinhos */
+    width: 42px !important;                 /* Tamanho ideal para as bolinhas */
+    height: 42px !important;
+    display: inline-flex !important;        
+    justify-content: center !important;
+    align-items: center !important;
+    transition: all 0.3s ease !important;
+}
+
+/* Efeito ao passar o mouse por cima dos ícones */
+.social-icons a:hover {
+    background-color: #5c4d37 !important;  /* Preenche com marrom dourado */
+    color: #ffffff !important;             /* Símbolo de dentro fica branco */
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        padding: 30px 15px;
+        text-align: center;
+    }
+
+    .footer-col {
+        margin: 10px 0;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form button {
+        width: 100%;
+    }
+
+    .social-icons a {
+        margin: 6px 6px 0 0;
+    }
+
+    .footer-map iframe {
+        width: 100%;
+        height: 180px;
+    }
+}

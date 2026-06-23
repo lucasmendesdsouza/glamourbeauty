@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamour Beauty • Produtos</title>
+    <link rel="stylesheet" href="..//CSS/Produtos.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         CABEÇALHO
+    ========================== -->
+    <header class="topo">
+        <div class="topo-container">
+            <div class="logo-area">
+                <h1 class="logo">GLAMOUR BEAUTY</h1>
+                <p class="slogan">
+                    O cuidado que seus fios merecem.
+                
+                Tratamentos profissionais, hidratação intensa
+                    e fórmulas escolhidas como joias líquidas.
+                </p>
+            </div>
+
+            <nav class="menu">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li>
+                        <a href="Carrinho.html" class="icon-link" aria-label="Carrinho">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 4H5L7.2 14.2C7.4 15 8.1 15.6 8.9 15.6H17.8C18.6 15.6 19.3 15 19.5 14.2L21 7.6H6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="10" cy="19" r="1.5" fill="currentColor"/>
+                                <circle cx="18" cy="19" r="1.5" fill="currentColor"/>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =========================
+         BANNER HERO
+    ========================== -->
+    <section class="banner">
+        <div class="banner-texto">
+            
+            </p>
+            <a href="#produtos">
+
+        
+
+            </a>
+        </div>
+    </section>
+
+        <!-- =========================
+            PRODUTOS
+        ========================== -->
+        <main id="produtos" class="produtos">
+           <h2 class="titulo-produtos">Produtos:</h2>
+
+        <!-- PRODUTO 1 -->
+        <article class="card-produto">
+            <img src="../img/kit1.jpeg" alt="Cronograma Perfeito">
+            <div class="info-produto">
+                <h3>
+                    Cronograma Perfeito
+                </h3>
+                <p>
+                    Cronograma capilar com hidratação, nutrição e reconstrução, para ter um cabelo bonito, leve e saudável. 
+                </p>
+                <span class="preco">
+                    R$ 129,90
+                </span>
+                <button class="btn-comprar" onclick="adicionarCarrinho('Cronograma Perfeito', 129.90)">
+                   Adicionar ao carrinho
+                </button>
+            </div>
+        </article>
+
+        <!-- PRODUTO 2 -->
+        <article class="card-produto">
+
+            <img src="../img/kit2.jpeg" alt="Kit Hidratação">
+
+            <div class="info-produto">
+
+                <h3>
+                    Kit Hidratação
+                </h3>
+
+                <p>
+                    Shampoo e condicionador super hidratantes de óleo de rícino, tornando o brilho do seu cabelo muito melhor.
+                </p>
+
+                <span class="preco">
+                    R$ 89,90
+                </span>
+
+                 <button class="btn-comprar" onclick="adicionarCarrinho('Kit Hidratação', 89.90)">
+                   Adicionar ao carrinho 
+                 </button>
+            </div>
+
+        </article>
+
+        <!-- PRODUTO 3 -->
+        <article class="card-produto">
+
+            <img src="../img/kit3.jpeg" alt="Máscara Concentrada">
+
+            <div class="info-produto">
+
+                <h3>
+                    Máscara Concentrada
+                </h3>
+                </h3>
+
+                <p>
+                    Para completar seu kit de hidratação leve nossa mascara concentrada com óleo de rícino e faça seu tratamento em casa.
+                </p>
+
+                <span class="preco">
+                    R$ 59,90
+                </span>
+
+                <button class="btn-comprar" onclick="adicionarCarrinho('Máscara Concentrada', 59.90)">
+                    Adicionar ao carrinho
+                </button>
+
+            </div>
+
+        </article>
+
+    </main>
+
+    <!-- =========================
+         RODAPÉ
+    ========================== -->
+    <footer class="rodape">
+        <p>
+            © 2026 Glamour Beauty• Todos os direitos reservados
+        </p>
+    </footer>
+
+    <script src="../JS/Carrinho.js"></script>
+
+</body>
+
+</html>

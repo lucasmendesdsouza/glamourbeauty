@@ -1,0 +1,198 @@
+body {
+    background: #fff5ea !important;
+} 
+
+title {
+    font-family: 'Cinzel', serif;
+    color: #7c610a;
+}
+
+.fundo-carrinho-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh; 
+  width: 100%;
+}
+
+.icone-carrinho {
+  width: 180px;  
+  height: 180px;
+  fill: none;
+  stroke: #ccaf51; /* Altere aqui para a cor que você preferir */
+  stroke-width: 1.2; 
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.2; 
+} 
+ 
+.btn-carrinho {
+    background-color: #bcab72;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: background-color 0.3s ease; 
+    margin-top: -10px; 
+    margin: left 30px;
+} 
+
+/* Isso força a área do menu a ocupar o espaço e ir para a direita */
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end; /* Empurra o Início e Produtos para o canto direito */
+    padding-right: 40px;       /* Cria o espaço que você queria da borda */
+} 
+
+/* 1. Junta a palavra "Seu Carrinho" e o botão dourado lado a lado */
+header.topo {
+    display: flex;
+    align-items: center; 
+    gap: 20px; /* Espaço entre o texto e o botão */
+}
+
+/* 2. Coloca "Início" e "Produtos" lado a lado e joga para cima */
+header.topo nav ul {
+    display: flex;
+    list-style: none; /* Remove as bolinhas pretas */
+    gap: 20px;        /* Espaço entre as duas palavras */
+    margin: 0;
+    padding: 0;
+}
+
+/* 3. Posiciona o menu lá no canto direito superior */
+header.topo nav {
+    position: absolute;
+    right: 40px;  /* Distância da borda direita que você pediu */
+    top: 30px;    /* Ajusta a altura para ficar alinhado por cima */
+} 
+/* ---- ESTILO VISUAL DOS LINKS (Início e Produtos) ---- */
+header.topo nav ul li a {
+    color: #bcab72;              /* Tira o azul feio e deixa dourado */
+    text-decoration: none;       /* Remove a linha azul de baixo */
+    font-size: 16px;          
+    font-weight: 500;
+    display: inline-block;       
+    
+    /* Cria a moldura em volta de cada palavra */
+    border: 1.5px solid #bcab72; /* Cor da moldura */
+    padding: 8px 16px;           /* Afasta o texto da borda */
+    border-radius: 20px;         /* Deixa arredondado */
+    
+    transition: all 0.3s ease;   /* Deixa a animação suave ao passar o mouse */
+}
+
+/* ---- EFEITO SUAVE AO PASSAR O MOUSE ---- */
+header.topo nav ul li a:hover {
+    background-color: #bcab72;   /* Preenche o fundo com o dourado */
+    color: #ffffff;              /* Muda a letra para branco */
+} 
+
+/* ---- 1. TÍTULO "SEU CARRINHO" ---- */
+header.topo h1 {
+    color: #333333;             /* Cor do texto principal */
+    font-size: 32px;            /* Tamanho da letra */
+}
+
+header.topo h1 span {
+    color: #bcab72;             /* Deixa a palavra "Carrinho" dourada */
+}
+
+/* ---- 2. O BOTÃO DE FECHAR "X" ---- */
+button[onclick="fecharCarrinho()"], 
+header.topo + button,
+.banner-texto button:first-of-type {
+    background-color: #f5f5f5;  /* Fundo cinza bem clarinho */
+    border: 1px solid #ddd;     /* Bordinha fina */
+    color: #333;                /* Cor do X */
+    width: 35px;                /* Deixa o botão quadrado */
+    height: 35px;
+    border-radius: 50px;        /* Deixa o botão do X redondo */
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;           /* Afasta do topo */
+}
+
+/* ---- 3. TEXTO DO TOTAL ---- */
+div, p, h3 {
+    /* Procura textos que tenham o valor do Total */
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* ---- 4. BOTÃO "FINALIZAR COMPRA" ---- */
+button[onclick="finalizarCompra()"],
+header.topo ~ button:last-of-type,
+.banner-texto button:last-of-type {
+    background-color: #bcab72;  /* Fundo dourado igual ao botão do topo */
+    color: white;               /* Letra branca */
+    border: none;
+    padding: 12px 28px;         /* Deixa o botão grande e elegante */
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 30px;        /* Deixa redondo igual ao outro */
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s;
+}
+
+button[onclick="finalizarCompra()"]:hover {
+    background-color: #9e8e59;  /* Dourado mais escuro ao passar o mouse */
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 0 12px;
+    }
+
+    header.topo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    header.topo nav {
+        position: static;
+        width: 100%;
+        padding-right: 0;
+        justify-content: flex-start;
+    }
+
+    header.topo nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .fundo-carrinho-container {
+        min-height: auto;
+        padding: 20px 0;
+    }
+
+    .icone-carrinho {
+        width: 120px;
+        height: 120px;
+    }
+
+    .btn-carrinho,
+    button[onclick="finalizarCompra()"] {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    button[onclick="fecharCarrinho()"], 
+    header.topo + button,
+    .banner-texto button:first-of-type {
+        width: 40px;
+        height: 40px;
+        margin-top: 0;
+    }
+}

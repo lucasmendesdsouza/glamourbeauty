@@ -1,0 +1,176 @@
+*{ 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+}
+
+body {
+    background: #fffcea; 
+margin: 0; 
+PADDING: 0;
+}  
+
+/* ---- 1. BARRA DO TOPO BEGE QUASE BRANCO ---- */
+header.topo-agendamento {
+    background-color: #faf6f0;      /* Bege bem clarinho, quase branco */
+    display: flex;                  /* Coloca o título e o Início lado a lado */
+    justify-content: space-between; /* Empurra o h2 para a esquerda e o Início para a direita */
+    align-items: center;            /* Alinha os dois no meio verticalmente */
+    padding: 15px 40px;             /* Dá espaço interno e desgruda das bordas da tela */
+    width: 100%;
+    box-sizing: border-box;
+    border-bottom: 1px solid #eae2d5; /* Linha divisória sutil fina embaixo do topo */
+}
+
+/* ---- 2. AJUSTAR O TÍTULO DENTRO DO TOPO ---- */
+header.topo-agendamento h2 {
+    color: #5c4d37;                 /* O marrom elegante para o título */
+    font-family: 'Cinzel', serif;   /* Mantém a fonte que você escolheu */
+    font-size: 26px;
+    margin: 0;                      /* Tira as margens que jogavam ele para baixo */
+}
+
+/* ---- 3. BOTÃO INÍCIO MARROM CLARO DOURADO ---- */
+header.topo-agendamento ul {
+    list-style: none;               /* Garante que a bolinha preta suma */
+    margin: 0;
+    padding: 0;
+}
+
+header.topo-agendamento li a {
+    color: #c5a880;                 /* Marrom claro dourado sofisticado */
+    text-decoration: none;          /* Remove a linha feia de baixo */
+    font-size: 16px;
+    font-weight: 500;
+    border: 1.5px solid #c5a880;    /* Moldura no marrom claro dourado */
+    padding: 8px 20px;              /* Espaço para o formato de botão */
+    border-radius: 30px;            /* Bem arredondado formato pílula */
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+/* Efeito ao passar o mouse no botão Início */
+header.topo-agendamento li a:hover {
+    background-color: #c5a880;      /* Preenche com o dourado claro */
+    color: #ffffff;                 /* Letra fica branca */
+}
+
+
+h3 {
+    color: #7c610a; 
+    font-family: 'Cinzel', serif;
+    font-size: 30px;
+    margin-top: 20px; 
+    margin-left: 50px;
+} 
+
+input[type="text"], input[type="email"], input[type="tel"], input[type="date"], input[type="time"] {
+    width: 300px; 
+    padding: 10px; 
+    margin: 10px 0; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+    font-size: 16px; 
+} 
+button {
+    background-color: #7c610a; 
+    color: white; 
+    padding: 10px 20px; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-size: 16px; 
+} 
+
+li a {
+    color: #c5a880;                 /* Marrom claro dourado sofisticado */
+    text-decoration: none;          /* Tira o risco azul de baixo */
+    font-size: 16px;
+    font-weight: 500;
+    border: 1.5px solid #c5a880;    /* Moldura no marrom claro dourado */
+    padding: 8px 20px;              /* Espaço interno para o formato de botão */
+    border-radius: 30px;            /* Cantos bem redondos formato pílula */
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+/* Efeito ao passar o mouse no Início */
+li a:hover {
+    background-color: #c5a880;
+    color: #ffffff;                 /* Letra fica branca */
+}
+
+/* Limpa a bolinha e margens da lista */
+li {
+    list-style: none;
+    display: inline-block;
+    margin: 0;
+} 
+
+/* ---- ESTILO DO TEXTO DO AGENDAMENTO CONFIRMADO ---- */
+.texto-confirmado {
+    font-family: 'Cinzel', serif !important; /* Fonte chique igual aos títulos */
+    font-size: 20px !important;              /* Letra bem maior e visível */
+    color: #5c4d37 !important;               /* Marrom dourado elegante */
+    font-weight: 500 !important;             /* Deixa a letra mais desenhada */
+    
+    /* Espaçamento e Separação Delicada */
+    margin-top: 20px !important;             /* Afasta o texto do título "Seus agendamentos:" */
+    padding: 15px 25px !important;           /* Dá espaço interno para respirar */
+    display: block !important;
+    
+    /* Moldura opcional muito sutil para parecer um cartãozinho de clínica */
+    background-color: #faf6f0 !important;   /* Fundo bege bem clarinho igual o topo */
+    border-radius: 30px !important;          /* Bordas bem redondinhas e delicadas */
+    border: 1px solid #eae2d5 !important;    /* Linha sutil envolta */
+}
+
+@media (max-width: 768px) {
+    header.topo-agendamento {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 15px 20px;
+    }
+
+    header.topo-agendamento h2 {
+        font-size: 22px;
+    }
+
+    header.topo-agendamento ul {
+        width: 100%;
+    }
+
+    header.topo-agendamento li {
+        display: block;
+        width: 100%;
+    }
+
+    header.topo-agendamento li a {
+        display: block;
+        text-align: center;
+        width: 100%;
+        padding: 10px 16px;
+    }
+
+    h3 {
+        margin-left: 20px;
+        margin-right: 20px;
+        font-size: 24px;
+    }
+
+    input[type="text"], input[type="email"], input[type="tel"], input[type="date"], input[type="time"] {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .texto-confirmado {
+        margin: 20px 16px 0 !important;
+        padding: 12px 16px !important;
+        font-size: 16px !important;
+    }
+}

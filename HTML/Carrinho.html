@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Carrinho • GLAMOUR BEAUTY</title> 
+    <link rel="stylesheet" href="../CSS/Carrinho.css">
+</head>
+
+<body>
+    <header class="topo">
+        <h1> <span>Seu Carrinho</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../HTML/Produtos.html">Produtos</a></li>
+                    
+                </ul>
+            </nav>
+            <div>
+                
+            </div>
+            <button class="btn-carrinho" onclick="abrirCarrinho()">
+                🛒 Carrinho (<span id="contador">0</span>)                                
+            </button>
+    </header>
+    <section class="banner">
+        <div class="banner-texto"> 
+  <div class="fundo-carrinho-container">
+    <!-- Ícone de Carrinho de Compras com Rodinhas -->
+    <svg xmlns="http://w3.org" viewBox="0 0 24 24" class="icone-carrinho">
+        <circle cx="8" cy="21" r="1"></circle>
+        <circle cx="19" cy="21" r="1"></circle>
+        <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+    </svg>
+</div>
+</div>
+            
+        </div>
+    </section>
+    
+        
+
+           
+        
+
+   
+
+    <div class="painel-carrinho" id="painel">
+
+        <div class="carrinho-topo">
+
+        
+
+            <button onclick="fecharCarrinho()">
+                ✖
+            </button>
+
+        </div>
+
+        <div id="lista-carrinho"></div>
+
+        <h3 id="total">
+            Total: R$ 0
+        </h3>
+
+        <button class="finalizar" onclick="finalizarCompra()">
+            Finalizar Compra
+        </button>
+
+    </div>
+
+    <script src="../JS/Carrinho.js"></script>
+
+</body>
+
+</html>

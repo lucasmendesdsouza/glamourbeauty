@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo Bege Claro/Creme bem suave */
+body {
+    background: #FAF6EE !important;
+    margin: 0;
+    font-family: 'Cinzel', serif;
+}
+
+/* FAIXA DO TOPO - Corrigida para mostrar a barra dourada/bege da sua marca */
+.botoes {
+    background: #E6D5B8 !important; /* Dourado/Bege fosco da sua Home */
+    padding: 20px 40px !important;
+    height: auto !important;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important; /* Título na esquerda, botões na direita */
+    align-items: center !important; /* Mesma altura/alinhamento */
+    position: relative !important;
+}
+
+/* TÍTULO GLAMOUR BEAUTY - Diminuído e em Dourado Escuro para dar contraste */
+.topo {
+    font-size: 1.5rem !important; 
+    color: #B89445 !important; /* Dourado */
+    font-weight: bold !important;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: static !important; 
+    margin: 0 !important;
+} 
+
+.logo-area h1{
+    font-size: 1.9rem !important;
+}
+
+/* Slogan logo abaixo em dourado mais suave */
+.slogan {
+    display: block !important;
+    font-size: 0.9rem !important;
+    color: #775f2c !important;
+    font-weight: 500;
+    position: static !important;
+    margin-top: 5px !important;
+}
+
+.menu {
+    /* Fixa os botões exatamente no canto superior direito */
+    position: absolute !important;
+    right: 18px !important;
+    top: 14px !important;
+    
+    /* Organiza tudo em linha horizontal */
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 15px !important;
+    
+    border: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    transform: none !important;
+}
+
+/* Força as tags do nav e da lista a ficarem em linha e tira as bolinhas */
+.menu nav, .menu ul, .menu li {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 15px !important;
+    list-style: none !important;
+    list-style-type: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Estilo de cada botão individual (Formato circular) */
+.menu a, nav a {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    white-space: nowrap;
+    
+    padding: 8px 20px !important;
+    border-radius: 50px !important;
+    
+    background-color: #ffffff !important;
+    color: #B89445 !important;
+    border: 2px solid #B89445 !important;
+    
+    transition: all 0.2s ease-in-out;
+}
+
+/* Mantém o ícone do carrinho normal, sem virar um botão gigante */
+.menu .icon-link, .menu a.icon-link {
+    border: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+    display: flex !important;
+}
+
+.menu .icon-link svg, .menu a svg {
+    width: 28px !important;
+    height: 28px !important;
+    border: none !important;
+    background: transparent !important;
+}
+
+/* Efeito ao passar o mouse */
+.menu a:hover, nav a:hover {
+    background-color: #B89445 !important;
+    color: #ffffff !important;
+}
+
+/* ==================== CONFIGURAÇÃO DO CATÁLOGO DE PRODUTOS ==================== */
+
+.catalog-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 26px;
+    color: #B89445; /* Dourado */
+    margin: 40px 0 30px;
+    border-bottom: 1px solid #E6D5B8;
+    padding-bottom: 10px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+/* Cards em Branco Puro */
+.product-card {
+    background: #ffffff !important; 
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(230, 213, 184, 0.3);
+}
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: #B89445; /* Dourado */
+    margin-bottom: 5px;
+}
+
+.product-sizes {
+    font-size: 12px;
+    color: #B89445;
+    margin-bottom: 10px;
+    opacity: 0.8;
+}
+
+.product-price {
+    font-size: 15px;
+    color: #B89445; /* Dourado */
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* Botões do Carrinho em Dourado/Bege */
+.add-to-cart {
+    width: 100%;
+    padding: 10px;
+    background: #E6D5B8; 
+    color: #ffffff;      
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.add-to-cart:hover {
+    background: #B89445;
+}
+
+.size-selector-sm11 {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #E6D5B8;
+    border-radius: 4px;
+    font-size: 12px;
+    color: #B89445;
+    background-color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+    .botoes {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 16px !important;
+        gap: 10px;
+    }
+
+    .topo {
+        font-size: 1.2rem !important;
+    }
+
+    .menu {
+        position: static !important;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 6px;
+    }
+
+    .menu nav, .menu ul, .menu li {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .catalog-container {
+        padding: 0 14px;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .product-image {
+        height: 180px;
+    }
+
+    .product-info {
+        padding: 12px;
+    }
+}
